@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Telegram Style Buttons</title>
+    <style>
+        body {
+            background-color: #ffffff; /* সাদা ব্যাকগ্রাউন্ড */
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+            font-family: sans-serif;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 400px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+
+        .btn {
+            background-color: #e1e3e6; /* টেলিগ্রামের বাটন কালার */
+            border: none;
+            padding: 15px;
+            border-radius: 8px;
+            color: #000000;
+            font-weight: 500;
+            font-size: 15px;
+            cursor: pointer;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .full-width {
+            grid-column: span 2;
+        }
+
+        .btn:active {
+            background-color: #d1d5d9;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <button class="btn">💼 কাজ করুন</button>
+        <button class="btn">💳 ব্যালেন্স</button>
+        <button class="btn">💸 উইথড্র</button>
+        <button class="btn">🏆 লিডারবোর্ড</button>
+        <button class="btn">📞 সাপোর্ট</button>
+        <button class="btn">📖 নতুন সদস্য</button>
+        <button class="btn full-width">👥 রেফার করুন</button>
+        <button class="btn full-width">⚙ Admin Panel</button>
+    </div>
+
+</body>
+</html>
